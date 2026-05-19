@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrar | Estacionamentos</title>
+    <script type="module" src="/js/pages/login.js"></script>
+  </head>
+  <body>
+    <main class="flex min-h-screen items-center justify-center bg-slate-50 p-4 dark:bg-slate-900">
+      <section class="w-full max-w-md rounded-xl border border-slate-200 bg-white p-8 shadow-sm dark:border-slate-800 dark:bg-slate-800">
+        <div class="mb-8 flex items-center gap-3">
+          <img src="./assets/logo.png" alt="Logotipo Estacionamentos" class="h-12 w-12 rounded-lg object-contain">
+          <div>
+            <h1 class="text-2xl font-bold text-slate-900 dark:text-white">Estacionamentos</h1>
+            <p class="text-sm text-slate-500 dark:text-slate-400">Acesse sua conta</p>
+          </div>
+        </div>
+        <form id="formLogin" class="space-y-4">
+          <div>
+            <label for="email" class="label">E-mail</label>
+            <input id="email" name="email" class="input mt-1" type="email" autocomplete="email" required>
+          </div>
+          <div>
+            <label for="senha" class="label">Senha</label>
+            <input id="senha" name="senha" class="input mt-1" type="password" autocomplete="current-password" required>
+          </div>
+          <button class="btn-primary w-full" type="submit">
+            <span data-heroicon="arrow-left-on-rectangle"></span>
+            Entrar
+          </button>
+          <a class="block text-center text-sm font-medium text-primary hover:text-primary-hover" href="#" aria-disabled="true">Esqueci minha senha</a>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

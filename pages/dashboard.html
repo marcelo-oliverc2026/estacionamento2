@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Estacionamentos</title>
+    <script type="module" src="/js/pages/dashboard.js"></script>
+  </head>
+  <body data-title="Dashboard">
+    <section data-page-content>
+      <div class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4" id="cardsResumo"></div>
+      <section class="card mt-6">
+        <div class="mb-4 flex items-center justify-between gap-3">
+          <h2 class="text-lg font-bold text-slate-900 dark:text-white">Movimentações recentes</h2>
+          <button id="atualizarDashboard" class="btn-secondary" type="button"><span data-heroicon="arrow-path"></span>Atualizar</button>
+        </div>
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Placa</th>
+                <th>Cliente</th>
+                <th>Entrada</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="movimentacoesRecentes"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </body>
+</html>
