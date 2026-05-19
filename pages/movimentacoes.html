@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movimentações | Estacionamentos</title>
+    <script type="module" crossorigin src="../assets/movimentacoes-Ch7qIDM5.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/supabase-B600_vg5.js">
+    <link rel="modulepreload" crossorigin href="../assets/layout-D17BPQGn.js">
+    <link rel="stylesheet" crossorigin href="../assets/supabase-DqdPCd1u.css">
+  </head>
+  <body data-title="Movimentações">
+    <section data-page-content>
+      <div class="grid gap-6 lg:grid-cols-2">
+        <form id="formEntrada" class="card space-y-4">
+          <div>
+            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Registrar entrada</h2>
+            <p class="text-sm text-slate-500 dark:text-slate-400">Informe a placa de um veículo ativo.</p>
+          </div>
+          <div>
+            <label for="placaEntrada" class="label">Placa</label>
+            <input id="placaEntrada" class="input mt-1 uppercase" maxlength="8" placeholder="ABC1D23" required>
+          </div>
+          <button class="btn-success" type="submit"><span data-heroicon="plus"></span>Registrar entrada</button>
+        </form>
+        <form id="formSaida" class="card space-y-4">
+          <div>
+            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Registrar saída</h2>
+            <p class="text-sm text-slate-500 dark:text-slate-400">A saída exige uma movimentação aberta.</p>
+          </div>
+          <div>
+            <label for="placaSaida" class="label">Placa</label>
+            <input id="placaSaida" class="input mt-1 uppercase" maxlength="8" placeholder="ABC1D23" required>
+          </div>
+          <div>
+            <label for="valorCobrado" class="label">Valor cobrado</label>
+            <input id="valorCobrado" class="input mt-1" min="0" step="0.01" type="number" placeholder="0,00" required>
+          </div>
+          <button class="btn-primary" type="submit"><span data-heroicon="banknotes"></span>Registrar saída</button>
+        </form>
+      </div>
+    </section>
+  </body>
+</html>

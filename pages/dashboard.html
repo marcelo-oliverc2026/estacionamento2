@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Estacionamentos</title>
+    <script type="module" crossorigin src="../assets/dashboard-D4fd0TRP.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/supabase-B600_vg5.js">
+    <link rel="modulepreload" crossorigin href="../assets/layout-D17BPQGn.js">
+    <link rel="modulepreload" crossorigin href="../assets/formatters-BFvWTscO.js">
+    <link rel="stylesheet" crossorigin href="../assets/supabase-DqdPCd1u.css">
+  </head>
+  <body data-title="Dashboard">
+    <section data-page-content>
+      <div class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4" id="cardsResumo"></div>
+      <section class="card mt-6">
+        <div class="mb-4 flex items-center justify-between gap-3">
+          <h2 class="text-lg font-bold text-slate-900 dark:text-white">Movimentações recentes</h2>
+          <button id="atualizarDashboard" class="btn-secondary" type="button"><span data-heroicon="arrow-path"></span>Atualizar</button>
+        </div>
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Placa</th>
+                <th>Cliente</th>
+                <th>Entrada</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="movimentacoesRecentes"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </body>
+</html>

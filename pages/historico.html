@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Histórico | Estacionamentos</title>
+    <script type="module" crossorigin src="../assets/historico-DDv6GMCU.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/supabase-B600_vg5.js">
+    <link rel="modulepreload" crossorigin href="../assets/layout-D17BPQGn.js">
+    <link rel="modulepreload" crossorigin href="../assets/formatters-BFvWTscO.js">
+    <link rel="stylesheet" crossorigin href="../assets/supabase-DqdPCd1u.css">
+  </head>
+  <body data-title="Histórico">
+    <section data-page-content>
+      <section class="card">
+        <form id="filtrosHistorico" class="mb-5 grid gap-4 md:grid-cols-4">
+          <div>
+            <label for="filtroPlaca" class="label">Placa</label>
+            <input id="filtroPlaca" class="input mt-1 uppercase" maxlength="8">
+          </div>
+          <div>
+            <label for="filtroInicio" class="label">Início</label>
+            <input id="filtroInicio" class="input mt-1" type="date">
+          </div>
+          <div>
+            <label for="filtroFim" class="label">Fim</label>
+            <input id="filtroFim" class="input mt-1" type="date">
+          </div>
+          <div>
+            <label for="filtroStatus" class="label">Status</label>
+            <select id="filtroStatus" class="input mt-1">
+              <option value="">Todos</option>
+              <option value="aberta">Aberta</option>
+              <option value="encerrada">Encerrada</option>
+            </select>
+          </div>
+          <div class="flex gap-2 md:col-span-4">
+            <button class="btn-primary" type="submit"><span data-heroicon="chart-bar"></span>Filtrar</button>
+            <button id="limparFiltros" class="btn-secondary" type="button"><span data-heroicon="x-circle"></span>Limpar</button>
+          </div>
+        </form>
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Placa</th>
+                <th>Cliente</th>
+                <th>Entrada</th>
+                <th>Saída</th>
+                <th>Valor</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="tabelaHistorico"></tbody>
+          </table>
+        </div>
+        <div class="mt-4 flex items-center justify-between gap-3">
+          <button id="paginaAnterior" class="btn-secondary" type="button">Anterior</button>
+          <span id="infoPagina" class="text-sm text-slate-600 dark:text-slate-300">Página 1 de 1</span>
+          <button id="proximaPagina" class="btn-secondary" type="button">Próxima</button>
+        </div>
+      </section>
+    </section>
+  </body>
+</html>
